@@ -1,0 +1,15 @@
+{
+  "name": "claude-notifs",
+  "displayName": "Claude Notifs",
+  "version": "3.0.0",
+  "description": "Focus-aware desktop toasts for Claude Code: finished / needs input / pick an option, plus a prompt-cache expiry warning. Click a toast to refocus the exact window and session tab.",
+  "author": {
+    "name": "Jeremy Bensoussan",
+    "email": "jeremybensous@gmail.com"
+  },
+  "homepage": "https://github.com/sousben/claude-notifs",
+  "repository": "https://github.com/sousben/claude-notifs.git",
+  "license": "MIT",
+  "keywords": ["notifications", "toast", "hooks", "focus", "prompt-cache"],
+  "hooks": "./hooks/hooks.json"
+}

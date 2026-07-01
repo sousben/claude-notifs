@@ -1,0 +1,5 @@
+# node-notifier (and its bundled notifier binaries) are fetched at install time
+node_modules/
+
+# transient runtime state
+*.bak

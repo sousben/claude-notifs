@@ -1,0 +1,14 @@
+{
+  "name": "claude-notifs",
+  "owner": {
+    "name": "Jeremy Bensoussan",
+    "email": "jeremybensous@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-notifs",
+      "source": "./",
+      "description": "Focus-aware desktop toasts for Claude Code, with click-to-focus (window + session tab) and prompt-cache expiry warnings."
+    }
+  ]
+}

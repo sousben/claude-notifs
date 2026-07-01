@@ -1,0 +1,15 @@
+{
+  "name": "claude-notifs",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Focus-aware desktop toast notifications for Claude Code (click the toast to focus the originating window and session tab). Zero runtime dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "install-hooks": "node install.js",
+    "uninstall-hooks": "node install.js --uninstall",
+    "test": "node test/test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
