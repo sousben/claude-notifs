@@ -1,6 +1,7 @@
 # claude-notifs
 
-**Focus-aware desktop notifications for [Claude Code](https://code.claude.com)** — Windows · macOS · Linux.
+**Focus-aware desktop notifications for [Claude Code](https://code.claude.com)** — Windows · macOS · Linux
+*(developed and tested on Windows; macOS and Linux support is implemented but so far untested — [reports welcome](https://github.com/sousben/claude-notifs/issues))*.
 
 A toast pops when Claude **finishes responding**, **needs your input**, or **asks you to pick
 an option** — but only if you've switched away from the window where you started the prompt.
@@ -38,10 +39,10 @@ Pick one method — installing both ways gives duplicate toasts.
 
 - **Node.js ≥ 18** (Claude Code already requires it).
 - **Windows 10/11** — works out of the box (the toast app ID is registered automatically).
-- **macOS** — allow your terminal/IDE to control **System Events** (first-run prompt); set
-  terminal-notifier to **Alerts** in Settings → Notifications for reliable clicks.
-- **Linux** — needs `notify-send` (`libnotify`). Click-to-focus needs X11 + `xdotool` +
-  libnotify ≥ 0.7.9; on Wayland toasts show but focus can't be tracked or raised.
+- **macOS** *(untested)* — allow your terminal/IDE to control **System Events** (first-run
+  prompt); set terminal-notifier to **Alerts** in Settings → Notifications for reliable clicks.
+- **Linux** *(untested)* — needs `notify-send` (`libnotify`). Click-to-focus needs X11 +
+  `xdotool` + libnotify ≥ 0.7.9; on Wayland toasts show but focus can't be tracked or raised.
   The installer warns about anything missing.
 
 ## How it works
