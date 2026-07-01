@@ -6,7 +6,7 @@ A toast pops when Claude **finishes responding**, **needs your input**, or **ask
 an option** — but only if you've switched away from the window where you started the prompt.
 Click it to jump back: to the exact window, and (VS Code / Cursor) the exact **session tab**.
 
-<img src="assets/toast-finished.png" width="420" alt="Toast: Claude finished responding">
+<img src="assets/demo.gif" alt="Demo: working in another window, the toast pops, clicking it brings the Claude Code window back to the front">
 
 It also warns you **just before a prompt cache expires**, so a quick follow-up keeps it warm:
 
